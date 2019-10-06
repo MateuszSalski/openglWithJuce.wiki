@@ -105,6 +105,8 @@ namespace OpenGL33Helpers
 };
 ```
 
+Changes in updateShader method:
+
 ```
 	int updateShader()
 	{
@@ -124,3 +126,12 @@ namespace OpenGL33Helpers
 		{
 ...
 ```
+
+## Solution 2.
+
+I have a feeling that solution 1 is not necessarily correct.
+
+https://learnopengl.com uses GLSL 3.3. So maybe also this project should use this version for shaders.
+In this case there should be any translation and shaders code should be rewritten to GLSL 3.3.
+
+Disadvantage could be that this code won't work on older GPUs.
